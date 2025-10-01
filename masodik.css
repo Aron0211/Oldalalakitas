@@ -1,0 +1,122 @@
+*{
+    box-sizing: border-box;
+}
+
+
+
+body{
+
+    text-align: center;
+    width: 80%;
+    max-width: 900px;
+    margin: auto;
+
+
+
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: 
+        "h h h"
+        "n m as"
+        "f f f"
+        ;
+}
+
+main{
+    background-color: rgb(148, 122, 90);
+    grid-area: m;
+}
+
+
+
+
+
+header{
+
+    background-color: rgb(224, 144, 144);
+    grid-area: h;
+
+}
+
+
+nav{
+
+    background-color: rgb(155, 155, 228);
+    grid-area: n;
+
+}
+
+nav ul{
+    padding: 0;
+}
+
+
+ nav li{
+    background-color: azure;
+    list-style-type: none;
+    padding: 5px;
+    margin: 5px 0;
+ }
+
+ nav a {
+    text-decoration: none;
+    
+ }
+
+ nav li:hover {
+    background-color: rgb(191, 164, 216);
+ }
+
+ 
+ nav li:hover a{
+    background-color: blueviolet;
+ }
+
+
+aside{
+
+    background-color: rgb(223, 101, 235);
+    grid-area: as;
+
+}
+
+
+footer{
+
+    background-color: rgb(179, 177, 177);
+    grid-area: f;
+
+}
+
+
+
+@media screen and (max-width:600px) {
+
+    body {
+    width: 100%;
+
+}
+
+body{
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: 
+        "h"
+        "n"
+        "m"
+        "as"
+        "f"
+    ;
+}
+
+nav ul{
+    display: grid;
+    grid-template-columns: 100px 100px;
+}
+
+nav li{
+    margin: 5px;
+}
+
+}
